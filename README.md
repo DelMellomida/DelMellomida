@@ -64,7 +64,7 @@ Short description of what it does and the stack used.
 
 ### 🕐 Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#57474](https://github.com/is-a-dev/register/pull/57474) in [is-a-dev/register](https://github.com/is-a-dev/register)
+1. 🎉 Merged PR [#1](https://github.com/DelMellomida/talaan/pull/1) in [DelMellomida/talaan](https://github.com/DelMellomida/talaan)
 <!--END_SECTION:activity-->
 
 ### 🏆 GitHub Trophies
